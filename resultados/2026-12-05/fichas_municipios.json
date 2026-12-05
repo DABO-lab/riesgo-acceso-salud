@@ -1,0 +1,377 @@
+{
+ "estado": "ok",
+ "fecha_corte": "2026-12-05",
+ "generado": "2026-12-05T21:19:09+00:00",
+ "redactado_por": "gemini-3.5-flash-lite",
+ "fichas": [
+  {
+   "hechos": {
+    "municipio": "Argelia",
+    "departamento": "Cauca",
+    "cod_mpio": "19050",
+    "ranking": 1,
+    "indice_riesgo": 92.9,
+    "nivel_riesgo": "Muy alto",
+    "grupo": "Grupo 1 (mayor riesgo)",
+    "afiliados": 26894,
+    "pct_en_eps_intervenidas": 100.0,
+    "eps_principal": "ASMET SALUD",
+    "pct_eps_principal": 82.7,
+    "eps_principal_intervenida": true,
+    "numero_eps": 3,
+    "sedes_ips": 2,
+    "ips_por_10mil_afiliados": 0.74,
+    "pct_rural": 81.0,
+    "pct_subsidiado": 97.0,
+    "prob_estar_en_top10": 100,
+    "componentes_de_mayor_a_menor": [
+     [
+      "régimen subsidiado",
+      98.8
+     ],
+     [
+      "baja oferta de IPS",
+      97.0
+     ],
+     [
+      "dependencia de EPS intervenidas",
+      94.6
+     ],
+     [
+      "ruralidad",
+      93.5
+     ],
+     [
+      "afiliación concentrada en pocas EPS",
+      76.3
+     ]
+    ],
+    "ipm_dane_2018": 50.1,
+    "barreras_acceso_salud_dane_2018": 13.8,
+    "municipio_pdet": true,
+    "noticias_del_municipio": [],
+    "noticias_del_departamento": [
+     {
+      "titulo": "Congresistas caucanos piden cuentas por crisis del San José",
+      "fuente": "Proclama del Pacifico",
+      "fecha": "2026-12-04",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRE5Fd2FBVGZGbHhhdExteXZ2NEJhYUNTU2NxeVA5ZlUteEdSb2k0cGxlMVBMWENQUDJoS3RCN3dnbkJ1cGVySUsyZzMwM3kwb2ZQV1cwMmUwcHRVZnBWSEd2S1NwUnZ4YkowRm9IM2dPekY4bF9uRS1SODQza2w1dXFDckVsTDg5NUhnRGxBUl9fLXFETXdJ?oc=5"
+     },
+     {
+      "titulo": "Superintendencia Nacional de Salud inspecciona el Hospital San José de Popayán tras denuncias laborales y administrativas",
+      "fuente": "Radio 1040 AM",
+      "fecha": "2026-12-04",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUGR0WmVkZWxqUXZoVEF0TmdMLUVkS1ZLRnczS0JaY3RRVEtZNzV5NDlZRHM5bmtsMURtOTA4Y2FvTGRCUHFIeFg5bjFJRzU1U0tTQktYZmZNUkJXVjNrODZyQ0JraHNTd0RTdDlsQlhWcXJSUThlR1NuVXNWNzhvVms1b1pQdnRZbDNkUXg5by1hOS1NRjg4aFFIWDB3RTVBUFhIdnRJWUR2dGxITThRMDhfYWhaVEQ4ZTYtR3F2dUxWZ2E1N0EwZTBVcmEtc21ha0k5TFVPa09Yd3ZRUUx0MGZZTDg3WXF3Sk9kLUJR?oc=5"
+     },
+     {
+      "titulo": "Declaran emergencia hospitalaria en el Universitario San José de Popayán por sobreocupación y crisis financiera",
+      "fuente": "El País",
+      "fecha": "2026-12-01",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdkY3WE1qbVRwakhmcXVidW5MdkpwYlYzaDZJSE5TSmZJWXZsZUZVdDRJRVhkVTFKMnloejk4T19QY1Nnc2F3NFZoQzhOcTAyWXNkRlFzRlJVLWdYNk1yTXUwMkFKTGxIOEdGdzI3YkowOVhFMUJ4WVFHOWZsbktkdUVzckR5ZEpmM25WZ0I3OVBMbXFKOEVOWGNVTUNuWkpyZi00MklmWWlZOXVWN1JRajVuU3I5cThFbWZUNDFjV1VxTGxMUWdFOTFXbjUtRVRZeUtXYWhvQ0J1V3JDeTZic2hWQ0dRSHYwdm5rbdIB8gFBVV95cUxOb1BpMFVISzVzMFpYblp3SVZoOFlpNG9QY0lCUlZOeVp1VDhFbTlYdjhFdl9EcDFNNU9YVy1YY0FHcThDd1REVWFjU0pJa00zeTZUbkFHUnI4cWtzN3BRWEpWOGRibE1LaG9JQmFOOC04S3ktM2ZGclpPUzdjelJ5S1l4Ti1HdkhMWVUxel82YUdyNzhKNlhySEhUN2s0VzZjV3N1aXRtTFE4Tk9ad3JfWldEbVczQVc2LTNyN1RQbmFGZDVRdUtoNmNxdGZ0TEhGQ1pGeFBNcUdHRlFQN3VRTTIwQmFlTHFFLWM0WE5udVNjdw?oc=5"
+     }
+    ]
+   },
+   "resumen": "El municipio de Argelia en Cauca presenta un nivel de riesgo muy alto con 26.894 afiliados en peligro de perder el acceso a la salud. Como contexto departamental, se registra una crisis hospitalaria en el Hospital San José de Popayán por sobreocupación y problemas financieros.",
+   "por_que": [
+    "El 100 % de los afiliados está en EPS intervenidas, destacando a ASMET SALUD con el 82,7 % de la población.",
+    "Existe una baja oferta con apenas 2 sedes de IPS, lo que equivale a 0,74 sedes por cada 10.000 afiliados.",
+    "El municipio tiene una alta ruralidad del 81,0 % y el 97,0 % de la población pertenece al régimen subsidiado.",
+    "El índice de riesgo general es de 92,9, ubicándose en el Grupo 1 de mayor riesgo."
+   ],
+   "accion_recomendada": "Se debe resolver la situación de la EPS principal o preparar la reasignación de afiliados, y reforzar la red pública de salud en el municipio.",
+   "advertencias": [
+    "Los datos cuentan sedes de atención y no camas hospitalarias.",
+    "Las noticias de crisis corresponden al departamento del Cauca y no necesariamente de forma directa al municipio de Argelia."
+   ]
+  },
+  {
+   "hechos": {
+    "municipio": "Leiva",
+    "departamento": "Nariño",
+    "cod_mpio": "52405",
+    "ranking": 2,
+    "indice_riesgo": 89.9,
+    "nivel_riesgo": "Muy alto",
+    "grupo": "Grupo 1 (mayor riesgo)",
+    "afiliados": 8757,
+    "pct_en_eps_intervenidas": 100.0,
+    "eps_principal": "ASMET SALUD",
+    "pct_eps_principal": 98.1,
+    "eps_principal_intervenida": true,
+    "numero_eps": 3,
+    "sedes_ips": 1,
+    "ips_por_10mil_afiliados": 1.14,
+    "pct_rural": 65.2,
+    "pct_subsidiado": 97.0,
+    "prob_estar_en_top10": 100,
+    "componentes_de_mayor_a_menor": [
+     [
+      "régimen subsidiado",
+      98.8
+     ],
+     [
+      "afiliación concentrada en pocas EPS",
+      94.7
+     ],
+     [
+      "baja oferta de IPS",
+      90.9
+     ],
+     [
+      "dependencia de EPS intervenidas",
+      88.6
+     ],
+     [
+      "ruralidad",
+      75.7
+     ]
+    ],
+    "ipm_dane_2018": 55.3,
+    "barreras_acceso_salud_dane_2018": 5.5,
+    "municipio_pdet": true,
+    "noticias_del_municipio": [],
+    "noticias_del_departamento": [
+     {
+      "titulo": "Usuarios de las EPS e IPS de Pasto, 'rajan' los servicios que prestan",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-12-05",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakxWRnBWOHZaWGNKSGNmcXlfZVowNHg1bTBOY05HcVB1LTRrcGVieWMwN043X2FQVDVXQUttQy1lWmVXOVJjMjc4TDNQYmdlZ0paV0pJOWg1ZWhGY2lhUFNZYzBuYmhROVJyM0g2eGpRNzNETjAxQlA0OE5hWGhxVURnMXBLdG5WRWJzNk5tVXVudmRqTDRweVJDa1BvWEVwTUxDT1JTQy0?oc=5"
+     }
+    ]
+   },
+   "resumen": "El municipio de Leiva presenta un nivel de riesgo muy alto de perder el acceso a la salud, ubicándose en el puesto 2 de riesgo a nivel nacional. La situación es crítica debido a la alta concentración de afiliados en una única EPS intervenida y una baja oferta de servicios.",
+   "por_que": [
+    "El 100 % de los afiliados se encuentra en EPS intervenidas y el 98,1 % pertenece específicamente a ASMET SALUD.",
+    "Existe una baja oferta de IPS con apenas 1 sede disponible para 8.757 afiliados, lo que equivale a 1,14 sedes por cada 10.000 afiliados.",
+    "El municipio cuenta con una alta ruralidad del 65,2 % y un régimen subsidiado del 97,0 %.",
+    "Presenta un índice de pobreza multidimensional del DANE de 2018 de 55,3 %."
+   ],
+   "accion_recomendada": "Se debe resolver la situación de la EPS principal o preparar la reasignación de los afiliados y reforzar la red pública del municipio. Esto garantizará la continuidad en la prestación de los servicios de salud.",
+   "advertencias": [
+    "Los datos cuentan únicamente el número de sedes y no la disponibilidad de camas hospitalarias.",
+    "El índice de pobreza multidimensional y las barreras de acceso corresponden a cifras del DANE del año 2018."
+   ]
+  },
+  {
+   "hechos": {
+    "municipio": "Mogotes",
+    "departamento": "Santander",
+    "cod_mpio": "68464",
+    "ranking": 3,
+    "indice_riesgo": 88.6,
+    "nivel_riesgo": "Muy alto",
+    "grupo": "Grupo 1 (mayor riesgo)",
+    "afiliados": 9269,
+    "pct_en_eps_intervenidas": 100.0,
+    "eps_principal": "NUEVA EPS",
+    "pct_eps_principal": 100.0,
+    "eps_principal_intervenida": true,
+    "numero_eps": 1,
+    "sedes_ips": 1,
+    "ips_por_10mil_afiliados": 1.08,
+    "pct_rural": 63.4,
+    "pct_subsidiado": 88.5,
+    "prob_estar_en_top10": 100,
+    "componentes_de_mayor_a_menor": [
+     [
+      "afiliación concentrada en pocas EPS",
+      98.4
+     ],
+     [
+      "dependencia de EPS intervenidas",
+      94.6
+     ],
+     [
+      "baja oferta de IPS",
+      91.9
+     ],
+     [
+      "ruralidad",
+      73.3
+     ],
+     [
+      "régimen subsidiado",
+      57.9
+     ]
+    ],
+    "ipm_dane_2018": 49.4,
+    "barreras_acceso_salud_dane_2018": 11.4,
+    "municipio_pdet": false,
+    "noticias_del_municipio": [],
+    "noticias_del_departamento": [
+     {
+      "titulo": "Filas de dos cuadras y hasta seis horas de espera: así viven los usuarios de la Nueva EPS en Floridablanca",
+      "fuente": "Vanguardia",
+      "fecha": "2026-12-01",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZzVvdU84UHlHR0gtNUd3eVduRGpiRXNSbXN4SW5QVHFNUThvRHhzNmMxb3hPM2ZiUXdfczNiek5VZXJsLVRkNV9FTm1RWmhsanBYVVhHam9IWWFWU0pjd2x5Y0l0Vkc0NlNncnFNaVBrZHNNWUpMTm1UVTRsSVlaVmR3b1BHaDFZbVV2UWZkMzdTRWxnWkY2R0NselIxWHEzWEJQcldHQllLeDVHTGpaQVBMTlF2MUJkMDRTeHhScHhBMTFORDN4NGlYbzNwbDZ3amdxZjBCcW8zRm9RWlo2OE5WUjVBUy1kMUdKcnBwbXl1VzdtZ2NwRWRoVU9pb3ZLUXdjcXdjSDc?oc=5"
+     },
+     {
+      "titulo": "Paro en Clínica Piedecuesta-Famisanar de Barrancabermeja",
+      "fuente": "Yariguíes Stereo",
+      "fecha": "2026-11-25",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaU9peDZfblVfWEFMZV9zM1VNYjZ1X3NESTRFVXVkN3F5Qi1DU2ttcFAwQ0hudTRCLTI5YUtOSHJuNGhPZks0OVBlbkQxM2tFSGdHa1I0bnRMY1NZUXkwQmlod3cxWnJqbl9RVDZ6ckxfalgtai0yMEViYUFxNUxRSU1KUlVhUzJoWnBhLWdIalBENVhQbmlfb0JFdWlnQQ?oc=5"
+     },
+     {
+      "titulo": "Santander: esta es la millonaria deuda que tiene en riesgo los servicios de Urgencias en el Hospital Universitario",
+      "fuente": "Vanguardia",
+      "fecha": "2026-11-21",
+      "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPN1BEcEZSa3ItWk1NUmE3eXFuVjZFemlNbDZYVHBnckY3RjRRZHhfVVZwTzZheGo2QmxtYjJJY0NLdF91djFTaFQ4WFdVOEdtZWRlOU5pSlpKZWJpYmk1MU85d3poQ0l4S0RxQmRyMDFNVmdzeWNuekdDcjhpMlVOczlRbmU1dDBuN185V0J6ZW5TX3JmaTJzbmFVdF9FUzFxZ3JSUVppWWlta09UdHBwMFhqemVWUlR1ZzJkeHNqdUhBWlE4bENQemppa0JvY29ZTUtDSEJLalZkU00zbHM2WUxKdXNDSThOalQ1dXdKNmt3dlhqTV9DV21hd3lfZTRVREkwbjlRcE1iOHdzV0F3?oc=5"
+     }
+    ]
+   },
+   "resumen": "El municipio de Mogotes presenta un nivel de riesgo muy alto de perder el acceso a la salud, ubicándose en el ranking 3. Toda la población depende de una sola EPS que se encuentra intervenida.",
+   "por_que": [
+    "El 100 % de los 9.269 afiliados depende de la NUEVA EPS, que está intervenida.",
+    "Existe una baja oferta con apenas 1 sede IPS registrada, equivalente a 1,08 sedes por cada 10.000 afiliados.",
+    "El municipio cuenta con una alta ruralidad del 63,4 % y un 88,5 % de la población en régimen subsidiado.",
+    "El indicador de dependencia de EPS intervenidas puntúa 94,6 y la afiliación concentrada en pocas EPS puntúa 98,4."
+   ],
+   "accion_recomendada": "Resolver la situación de la EPS principal o preparar la reasignación de afiliados, y reforzar la red pública del municipio.",
+   "advertencias": [
+    "Los datos cuentan sedes de atención y no la capacidad en camas hospitalarias.",
+    "Las noticias corresponden a situaciones del departamento de Santander y no necesariamente al municipio de Mogotes."
+   ]
+  },
+  {
+   "hechos": {
+    "municipio": "La Montañita",
+    "departamento": "Caquetá",
+    "cod_mpio": "18410",
+    "ranking": 4,
+    "indice_riesgo": 88.3,
+    "nivel_riesgo": "Muy alto",
+    "grupo": "Grupo 1 (mayor riesgo)",
+    "afiliados": 13254,
+    "pct_en_eps_intervenidas": 100.0,
+    "eps_principal": "ASMET SALUD",
+    "pct_eps_principal": 92.2,
+    "eps_principal_intervenida": true,
+    "numero_eps": 2,
+    "sedes_ips": 2,
+    "ips_por_10mil_afiliados": 1.51,
+    "pct_rural": 71.1,
+    "pct_subsidiado": 94.8,
+    "prob_estar_en_top10": 100,
+    "componentes_de_mayor_a_menor": [
+     [
+      "dependencia de EPS intervenidas",
+      94.6
+     ],
+     [
+      "régimen subsidiado",
+      91.4
+     ],
+     [
+      "afiliación concentrada en pocas EPS",
+      86.8
+     ],
+     [
+      "ruralidad",
+      83.9
+     ],
+     [
+      "baja oferta de IPS",
+      82.2
+     ]
+    ],
+    "ipm_dane_2018": 56.2,
+    "barreras_acceso_salud_dane_2018": 8.9,
+    "municipio_pdet": true,
+    "noticias_del_municipio": [],
+    "noticias_del_departamento": []
+   },
+   "resumen": "El municipio de La Montañita presenta un nivel de riesgo muy alto de perder el acceso a la salud, ubicándose en el grupo 1 de mayor riesgo. Esta situación afecta a 13.254 afiliados que dependen casi en su totalidad de una EPS intervenida.",
+   "por_que": [
+    "El 100 % de los afiliados se encuentra en EPS intervenidas y el 92,2 % depende específicamente de ASMET SALUD, que está intervenida.",
+    "Existe una baja oferta de IPS con apenas 2 sedes para todo el municipio, lo que equivale a 1,51 sedes por cada 10.000 afiliados.",
+    "El municipio cuenta con una alta ruralidad del 71,1 % y una concentración del régimen subsidiado del 94,8 %.",
+    "Se registra un índice de pobreza multidimensional del DANE de 56,2 % según las cifras de 2018."
+   ],
+   "accion_recomendada": "Es necesario resolver la situación de la EPS principal o preparar la reasignación de los afiliados a otras entidades. Asimismo, se debe reforzar de manera urgente la red pública de salud en el municipio.",
+   "advertencias": [
+    "Los datos disponibles cuentan únicamente el número de sedes y no la capacidad real en camas.",
+    "Las cifras de pobreza multidimensional y barreras de acceso corresponden al censo del DANE de 2018."
+   ]
+  },
+  {
+   "hechos": {
+    "municipio": "Florencia",
+    "departamento": "Cauca",
+    "cod_mpio": "19290",
+    "ranking": 5,
+    "indice_riesgo": 87.7,
+    "nivel_riesgo": "Muy alto",
+    "grupo": "Grupo 1 (mayor riesgo)",
+    "afiliados": 5730,
+    "pct_en_eps_intervenidas": 100.0,
+    "eps_principal": "ASMET SALUD",
+    "pct_eps_principal": 95.9,
+    "eps_principal_intervenida": true,
+    "numero_eps": 2,
+    "sedes_ips": 1,
+    "ips_por_10mil_afiliados": 1.75,
+    "pct_rural": 74.5,
+    "pct_subsidiado": 94.9,
+    "prob_estar_en_top10": 100,
+    "componentes_de_mayor_a_menor": [
+     [
+      "dependencia de EPS intervenidas",
+      94.6
+     ],
+     [
+      "régimen subsidiado",
+      91.6
+     ],
+     [
+      "afiliación concentrada en pocas EPS",
+      91.0
+     ],
+     [
+      "ruralidad",
+      87.7
+     ],
+     [
+      "baja oferta de IPS",
+      76.6
+     ]
+    ],
+    "ipm_dane_2018": 36.3,
+    "barreras_acceso_salud_dane_2018": 4.7,
+    "municipio_pdet": false,
+    "noticias_del_municipio": [],
+    "noticias_del_departamento": [
+     {
+      "titulo": "Congresistas caucanos piden cuentas por crisis del San José",
+      "fuente": "Proclama del Pacifico",
+      "fecha": "2026-12-04",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRE5Fd2FBVGZGbHhhdExteXZ2NEJhYUNTU2NxeVA5ZlUteEdSb2k0cGxlMVBMWENQUDJoS3RCN3dnbkJ1cGVySUsyZzMwM3kwb2ZQV1cwMmUwcHRVZnBWSEd2S1NwUnZ4YkowRm9IM2dPekY4bF9uRS1SODQza2w1dXFDckVsTDg5NUhnRGxBUl9fLXFETXdJ?oc=5"
+     },
+     {
+      "titulo": "Superintendencia Nacional de Salud inspecciona el Hospital San José de Popayán tras denuncias laborales y administrativas",
+      "fuente": "Radio 1040 AM",
+      "fecha": "2026-12-04",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUGR0WmVkZWxqUXZoVEF0TmdMLUVkS1ZLRnczS0JaY3RRVEtZNzV5NDlZRHM5bmtsMURtOTA4Y2FvTGRCUHFIeFg5bjFJRzU1U0tTQktYZmZNUkJXVjNrODZyQ0JraHNTd0RTdDlsQlhWcXJSUThlR1NuVXNWNzhvVms1b1pQdnRZbDNkUXg5by1hOS1NRjg4aFFIWDB3RTVBUFhIdnRJWUR2dGxITThRMDhfYWhaVEQ4ZTYtR3F2dUxWZ2E1N0EwZTBVcmEtc21ha0k5TFVPa09Yd3ZRUUx0MGZZTDg3WXF3Sk9kLUJR?oc=5"
+     },
+     {
+      "titulo": "Declaran emergencia hospitalaria en el Universitario San José de Popayán por sobreocupación y crisis financiera",
+      "fuente": "El País",
+      "fecha": "2026-12-01",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdkY3WE1qbVRwakhmcXVidW5MdkpwYlYzaDZJSE5TSmZJWXZsZUZVdDRJRVhkVTFKMnloejk4T19QY1Nnc2F3NFZoQzhOcTAyWXNkRlFzRlJVLWdYNk1yTXUwMkFKTGxIOEdGdzI3YkowOVhFMUJ4WVFHOWZsbktkdUVzckR5ZEpmM25WZ0I3OVBMbXFKOEVOWGNVTUNuWkpyZi00MklmWWlZOXVWN1JRajVuU3I5cThFbWZUNDFjV1VxTGxMUWdFOTFXbjUtRVRZeUtXYWhvQ0J1V3JDeTZic2hWQ0dRSHYwdm5rbdIB8gFBVV95cUxOb1BpMFVISzVzMFpYblp3SVZoOFlpNG9QY0lCUlZOeVp1VDhFbTlYdjhFdl9EcDFNNU9YVy1YY0FHcThDd1REVWFjU0pJa00zeTZUbkFHUnI4cWtzN3BRWEpWOGRibE1LaG9JQmFOOC04S3ktM2ZGclpPUzdjelJ5S1l4Ti1HdkhMWVUxel82YUdyNzhKNlhySEhUN2s0VzZjV3N1aXRtTFE4Tk9ad3JfWldEbVczQVc2LTNyN1RQbmFGZDVRdUtoNmNxdGZ0TEhGQ1pGeFBNcUdHRlFQN3VRTTIwQmFlTHFFLWM0WE5udVNjdw?oc=5"
+     }
+    ]
+   },
+   "resumen": "El municipio de Florencia presenta un nivel de riesgo muy alto de perder el acceso a la salud, ubicándose en el ranking 5 con un índice de 87,7. Su población enfrenta una alta vulnerabilidad debido a la dependencia absoluta de EPS intervenidas y una oferta limitada de servicios.",
+   "por_que": [
+    "El 100 % de los 5.730 afiliados depende de EPS intervenidas, estando el 95,9 % concentrado en ASMET SALUD.",
+    "Existe una baja oferta de IPS con apenas 1 sede disponible, lo que equivale a 1,75 sedes por cada 10.000 afiliados.",
+    "El municipio registra una alta ruralidad del 74,5 % y una predominancia del régimen subsidiado del 94,9 %.",
+    "Presenta condiciones socioeconómicas complejas, reflejadas en un índice de pobreza multidimensional (IPM) del DANE de 36,3 % en 2018."
+   ],
+   "accion_recomendada": "Se debe resolver la situación de la EPS principal o preparar la reasignación de los afiliados, a la vez que se refuerza la red pública de salud. Es fundamental garantizar la continuidad en la prestación de servicios para la población del municipio.",
+   "advertencias": [
+    "Los datos de infraestructura cuentan únicamente las sedes de IPS disponibles y no miden el número real de camas o capacidad resolutiva.",
+    "Las noticias sobre crisis hospitalarias corresponden al nivel departamental en el Cauca y no necesariamente reflejan la situación operativa directa dentro del municipio de Florencia."
+   ]
+  }
+ ]
+}
